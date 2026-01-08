@@ -1,0 +1,1 @@
+python SBDG_train.py --measured_dataset EOC1-depression --simulated_dataset SarSim-depression --src 17 --tar_names 15-30-45 --domain_names 17-25-30-40-45 --lr 0.001 --total_iter 6000 --batch_size 32 --net_name net_4conv2fc --DG_mode ova --da_loss mkmmd cmkmmd spa --sigma 1 --weight 1 0.5 5 --print_freq 10 --val_freq 10 --seed 2021
